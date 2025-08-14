@@ -1,0 +1,22 @@
+﻿body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fafafa;
+  color: #333;
+}
+
+.navbar {
+  background: black;
+  padding: 1rem;
+}
+
+.navbar a {
+  color: white;
+  margin-right: 1rem;
+  text-decoration: none;
+}
+
+h1 {
+  color: #b4915c; /* Luxury gold tone */
+}
+
